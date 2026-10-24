@@ -1,26 +1,23 @@
 # MCP Tab Control
 
-Welcome to the official support hub for **MCP Tab Control**.
+An incredibly fast Chrome tab manager with an embedded AI Assistant, plus an optional local daemon for developers using the Model Context Protocol (MCP).
 
-This repository is dedicated to community discussions, feature requests, and bug reporting.
+## Installation
 
-## 📥 Installation
+### 1. The Chrome Extension (For Everyone)
+Get the powerful visual dashboard and the built-in AI Assistant. This requires no technical setup.
+👉 [Install from the Chrome Web Store](#) *(Link coming soon)*
 
-MCP Tab Control requires two pieces to function: a background system daemon and a Chrome Extension.
+### 2. Local MCP Daemon (macOS Beta - For Developers)
+Want to control Chrome using Claude Desktop, Cursor, or the Gemini CLI? Install our local Go daemon to bridge your browser to the Model Context Protocol.
 
-### 1. Install the Daemon (macOS/Linux)
-Open your terminal and run the following command to download and install the background router:
-
+**Install the router (macOS only):**
 ```bash
 curl -fsSL https://raw.githubusercontent.com/tabctrl-io/tabctrl-io/main/scripts/install.sh | bash
 ```
-Once installed, start the background service:
-```bash
-mcp-tab-control start
-```
 
-### 2. Connect Your AI Agent
-Add the stateless tool configuration to your AI agent's configuration file:
+**Connect your agent:**
+Add the tool to your AI agent's MCP configuration:
 ```json
 {
   "mcpServers": {
@@ -32,18 +29,6 @@ Add the stateless tool configuration to your AI agent's configuration file:
 }
 ```
 
-### 3. Install the Chrome Extension
-*(Installation instructions for the Chrome Extension via the Chrome Web Store will be placed here upon publication.)*
-
----
-
-## 🗣 How to Share Feedback
-
-We want to build the ultimate AI browser integration, and your feedback is critical to that mission.
-
-*   🐛 **Found a bug?** 
-    Please submit a report via the **Issues** tab. 
-    *Tip: The easiest way to report a bug is directly through the "Support & Feedback" section in the MCP Tab Control Chrome Extension. This allows you to securely attach sanitized diagnostic logs, helping us resolve issues much faster.*
-
-*   💡 **Have an idea or a question?**
-    Join the conversation in the **Discussions** tab. We'd love to hear your feature requests, workflow ideas, and general questions.
+## Feedback & Support
+*   🐛 **Bugs:** The easiest way to report a bug is via the "Support & Feedback" section in the Extension Options. You can optionally attach sanitized logs to help us fix it faster. Alternatively, open an Issue here.
+*   💡 **Ideas:** Have a feature request? Join the Discussions tab.
