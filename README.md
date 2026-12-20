@@ -1,23 +1,29 @@
 # MCP Tab Control
 
-An incredibly fast Chrome tab manager with an embedded AI Assistant, plus an optional local daemon for developers using the Model Context Protocol (MCP).
+A fast browser tab manager that connects Chrome and Edge to AI assistants via the Model Context Protocol (MCP), supporting both zero-install Cloud MCP and a 100% local open-source Go daemon.
 
-## Installation
+## Architecture
 
-### 1. The Chrome Extension (For Everyone)
-Get the powerful visual dashboard and the built-in AI Assistant. This requires no technical setup.
-👉 [Install from the Chrome Web Store](#) *(Link coming soon)*
+MCP Tab Control offers two ways to connect your browser to AI assistants:
 
-### 2. Local MCP Daemon (macOS Beta - For Developers)
-Want to control Chrome using Claude Desktop, Cursor, or the Gemini CLI? Install our local Go daemon to bridge your browser to the Model Context Protocol.
+- **Cloud MCP (Zero-Install):** Connect ChatGPT, Claude, or Gemini directly via Google/OIDC sign-in at [tabctrl.io](https://tabctrl.io). Works on any OS with no local daemon required.
+- **Local Go Daemon (Apache 2.0):** 100% local, zero-cloud MCP bridge for Cursor, Claude Desktop, and Gemini CLI on macOS & Linux. Source code and binaries live in [tabctrl-io/hub](https://github.com/tabctrl-io/hub).
 
-**Install the router (macOS only):**
+## Install
+
+### 1. Browser Extension (Chrome & Edge)
+Install the MCP Tab Control extension to manage tabs and bridge your browser to Cloud MCP or the Local Go Daemon:
+- **Chrome Web Store & Edge Add-ons:** Store listing links will be added here upon store approval.
+- **Prebuilt Releases:** Download local daemon binaries from [GitHub Releases](https://github.com/tabctrl-io/hub/releases).
+
+### 2. Local Go Daemon (macOS & Linux)
+Run the official install script to set up the local Go daemon and Chrome Native Messaging host:
 ```bash
 curl -fsSL https://raw.githubusercontent.com/tabctrl-io/tabctrl-io/main/scripts/install.sh | bash
 ```
 
 **Connect your agent:**
-Add the tool to your AI agent's MCP configuration:
+Add the stdio spoke to your AI agent's MCP configuration (e.g., `claude_desktop_config.json`, Cursor, or Gemini CLI):
 ```json
 {
   "mcpServers": {
@@ -29,6 +35,10 @@ Add the tool to your AI agent's MCP configuration:
 }
 ```
 
-## Feedback & Support
-*   🐛 **Bugs:** The easiest way to report a bug is via the "Support & Feedback" section in the Extension Options. You can optionally attach sanitized logs to help us fix it faster. Alternatively, open an Issue here.
-*   💡 **Ideas:** Have a feature request? Join the Discussions tab.
+## Tiered Support Policy
+- **Tier 1 (CI-tested, v1.0):** Chrome & Edge extension, Cloud MCP (any OS), Local Go MCP on macOS & Linux.
+- **Tier 2 (Planned / Community):** Firefox extension (`wxt -b firefox`), Windows Local Go MCP (named pipes).
+
+## Feedback, Support & Privacy
+- **Bug Reports:** Open an issue at [github.com/tabctrl-io/tabctrl-io/issues](https://github.com/tabctrl-io/tabctrl-io/issues) or use the Support & Feedback section in the Extension Options.
+- **Privacy Policy:** Read our privacy policy at [tabctrl.io/privacy.html](https://tabctrl.io/privacy.html).
