@@ -14,7 +14,7 @@ MCP Tab Control offers two ways to connect your browser to AI assistants:
 ### 1. Browser Extension (Chrome & Edge)
 Install the MCP Tab Control extension to manage tabs and bridge your browser to Cloud MCP or the Local Go Daemon:
 - **Chrome Web Store & Edge Add-ons:** Store listing links will be added here upon store approval.
-- **Prebuilt Releases:** Download local daemon binaries from [GitHub Releases](https://github.com/tabctrl-io/hub/releases).
+- **Prebuilt Releases:** Download local daemon binaries from [GitHub Releases](https://github.com/tabctrl-io/tabctrl-io/releases).
 
 ### 2. Local Go Daemon (macOS & Linux)
 Run the official install script to set up the local Go daemon and Chrome Native Messaging host:
